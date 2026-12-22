@@ -1,0 +1,22 @@
+# Local runs on real data: configs with local paths, inputs and results
+/local/
+
+# Inputs and results of runs
+/data/
+/results/
+/demo/results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and operating system
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <title id="title">ARISE</title>
+  <desc id="desc">Androgen Receptor Integrative Screening of Effectors. An androgen receptor dimer on DNA and three evidence tracks, Reach, Response and Relevance, converge on a prioritized candidate in a ranked gene list.</desc>
+  <g id="ARISE" transform="translate(0 -14)" fill="#00113F" stroke-linejoin="round">
+    <g id="badge-field" inkscape:label="Hexagon • white field">
+      <path fill="#FFFFFF" d="M617 49 C623 45 631 45 637 49 L1142 357 C1149 361 1152 367 1152 375 L1152 907 C1152 915 1149 921 1142 925 L637 1233 C631 1237 623 1237 617 1233 L112 925 C105 921 102 915 102 907 L102 375 C102 367 105 361 112 357 Z"/>
+    </g>
+    <g id="evidence" inkscape:label="Three lines of evidence">
+      <g id="reach" inkscape:label="Reach • regulatory activity" fill="#007DFA">
+        <path id="reach-arc" fill="none" stroke="#007DFA" stroke-width="18" d="M254 560 C247 375 376 205 538 205 C645 205 718 282 753 403"/>
+        <path id="regulatory-peaks" d="M449 218 C458 213 464 214 471 202 C479 187 482 180 488 180 C496 180 500 195 508 195 C522 195 524 141 538 141 C552 141 552 195 565 195 C574 195 577 169 587 169 C598 169 601 204 613 211 C618 214 624 216 628 220 L620 226 C567 206 505 207 451 228 Z"/>
+      </g>
+      <g id="response" inkscape:label="Response • androgen-induced expression" fill="#00B494">
+        <path id="response-arc" fill="none" stroke="#00B494" stroke-width="17" d="M280 564 C282 418 391 286 537 286 C635 286 701 339 753 433"/>
+        <g id="expression-bars">
+          <rect x="480" y="271" width="29" height="21"/>
+          <rect x="518" y="255" width="29" height="34"/>
+          <rect x="557" y="235" width="29" height="55"/>
+        </g>
+      </g>
+      <g id="relevance" inkscape:label="Relevance • tumor expression association" fill="#FB7100">
+        <path id="relevance-arc" fill="none" stroke="#FB7100" stroke-width="16" d="M304 564 C325 446 428 349 546 349 C627 349 700 395 753 463"/>
+        <g id="cohort-observations">
+          <circle cx="421" cy="363" r="10"/><circle cx="454.5" cy="345" r="10"/><circle cx="488" cy="333" r="10"/>
+          <circle cx="415" cy="416" r="10"/><circle cx="447" cy="398" r="10"/><circle cx="481" cy="381" r="10"/>
+        </g>
+      </g>
+    </g>
+    <g id="ranked-genes" inkscape:label="Ranked candidates" stroke="#00113F">
+      <g id="prioritized-gene" inkscape:label="Highest-ranked candidate" fill="#FFBF00" stroke-width="10">
+        <g id="transcription-start" fill="#00113F" stroke="none">
+          <path d="M797 405 L797 337 L850 337 L850 318 L890 343 L850 368 L850 349 L809 349 L809 405 Z"/>
+        </g>
+        <path id="top-gene-connectors" d="M850 432 L1010 432" fill="none" stroke-width="11"/>
+        <rect x="765" y="404.5" width="97" height="56" rx="5"/>
+        <rect x="898" y="404.5" width="61.5" height="56" rx="5"/>
+        <rect x="994" y="404.5" width="103" height="56" rx="5"/>
+      </g>
+      <g id="integrated-scores" inkscape:label="Rank aggregation" stroke-width="7.5">
+        <circle cx="753" cy="403" r="15.5" fill="#007DFA"/>
+        <circle cx="753" cy="433" r="15.5" fill="#00B494"/>
+        <circle cx="753" cy="463" r="15.5" fill="#FB7100"/>
+      </g>
+      <g id="second-gene" fill="#8EBCFC" stroke-width="8">
+        <path d="M836 530 L992 530" fill="none" stroke-width="9"/>
+        <rect x="765" y="513" width="81.5" height="34" rx="4.5"/>
+        <rect x="887.5" y="513" width="48" height="34" rx="4.5"/>
+        <rect x="973.5" y="513" width="73.5" height="34" rx="4.5"/>
+      </g>
+      <g id="third-gene" fill="#8EBCFC" stroke-width="8">
+        <path d="M830 612 L981 612" fill="none" stroke-width="9"/>
+        <rect x="765" y="595.5" width="74" height="33" rx="4.5"/>
+        <rect x="878" y="595.5" width="45.5" height="33" rx="4.5"/>
+        <rect x="960.5" y="595.5" width="70" height="33" rx="4.5"/>
+      </g>
+    </g>
+    <g id="DNA" inkscape:label="DNA double helix" stroke="#00113F" stroke-width="8">
+      <g id="base-pairs" inkscape:label="Base pairs" stroke-width="17" fill="none">
+        <path d="M148 713 L148 824 M187 707 L187 819 M226 731 L226 796"/>
+        <path d="M331 733 L331 795 M372 704 L372 820 M413 686 L413 841 M454 701 L454 823 M495 730 L495 797"/>
+        <path d="M601 735 L601 791 M642 700 L642 827 M683 686 L683 842 M724 701 L724 827 M765 736 L765 794"/>
+        <path d="M871 735 L871 791 M912 700 L912 827 M953 686 L953 842 M994 701 L994 827 M1035 736 L1035 794"/>
+      </g>
+      <g id="reverse-ribbons" inkscape:label="Far turns" fill="#0047D1">
+        <path d="M102 725 C154 676 209 681 278 738 C321 778 375 828 434 830 L413 848 C395 849 363 846 344 834 C320 820 298 808 278 790 C198 715 173 682 102 779 Z"/>
+        <path d="M392 698 L413 680 C431 679 463 682 482 694 C506 708 528 720 548 738 C591 779 644 828 704 830 L683 848 C665 849 633 846 614 834 C590 820 568 808 548 790 C505 749 452 700 392 698 Z"/>
+        <path d="M662 698 L683 680 C701 679 733 682 752 694 C776 708 798 720 818 738 C861 779 914 828 974 830 L953 848 C935 849 903 846 884 834 C860 820 838 808 818 790 C775 749 722 700 662 698 Z"/>
+        <path d="M932 698 L953 680 C971 679 1003 682 1022 694 C1046 708 1068 720 1088 738 L1112 760 L1088 790 C1045 749 992 700 932 698 Z"/>
+      </g>
+      <g id="forward-ribbons" inkscape:label="Near turns" fill="#009BFC">
+        <path d="M102 797 C166 833 222 794 278 738 C322 694 365 674 413 674 C439 674 463 682 482 694 C395 683 339 728 278 790 C228 840 165 862 102 827 Z"/>
+        <path d="M344 834 C431 845 487 800 548 738 C592 694 635 674 683 674 C709 674 733 682 752 694 C665 683 609 728 548 790 C504 834 461 854 413 854 C387 854 363 846 344 834 Z"/>
+        <path d="M614 834 C701 845 757 800 818 738 C862 694 905 674 953 674 C979 674 1003 682 1022 694 C935 683 879 728 818 790 C774 834 731 854 683 854 C657 854 633 846 614 834 Z"/>
+        <path d="M884 834 C971 845 1027 800 1088 746 C1109 728 1130 711 1152 695 L1152 764 C1130 781 1112 790 1093 804 C1049 837 1003 854 953 854 C927 854 903 846 884 834 Z"/>
+      </g>
+    </g>
+    <g id="AR-dimer" inkscape:label="DNA-bound androgen receptor homodimer">
+      <g id="AR-right" inkscape:label="AR subunit 2" fill-rule="evenodd">
+        <circle cx="436.5" cy="644" r="97" fill="#FFBF00" stroke="#00113F" stroke-width="12"/>
+        <g id="AR-right-label" aria-label="AR" transform="translate(171 0)">
+          <path d="M201.5 671.5 L229.5 605.5 L245.5 605.5 L273 671.5 L254.5 671.5 L249.5 658.5 L224 658.5 L219 671.5 Z M229 645.5 L244.5 645.5 L237 624 Z"/>
+          <path d="M276 605.5 L301.5 605.5 C318.5 605.5 327 613.5 327 626 C327 635 322 641 312.5 644.5 L331 671.5 L311 671.5 L297 646 L292 646 L292 671.5 L276 671.5 Z M292 618.5 L292 633.5 L300.5 633.5 C306.5 633.5 310 631 310 626 C310 621 306.5 618.5 300.5 618.5 Z"/>
+        </g>
+      </g>
+      <g id="AR-left" inkscape:label="AR subunit 1" fill-rule="evenodd">
+        <circle cx="266.5" cy="646" r="97" fill="#FFBF00" stroke="#00113F" stroke-width="12"/>
+        <g id="AR-left-label" aria-label="AR">
+          <path d="M201.5 671.5 L229.5 605.5 L245.5 605.5 L273 671.5 L254.5 671.5 L249.5 658.5 L224 658.5 L219 671.5 Z M229 645.5 L244.5 645.5 L237 624 Z"/>
+          <path d="M276 605.5 L301.5 605.5 C318.5 605.5 327 613.5 327 626 C327 635 322 641 312.5 644.5 L331 671.5 L311 671.5 L297 646 L292 646 L292 671.5 L276 671.5 Z M292 618.5 L292 633.5 L300.5 633.5 C306.5 633.5 310 631 310 626 C310 621 306.5 618.5 300.5 618.5 Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="wordmark" transform="translate(3 0)" inkscape:label="ARISE • outlined lettering" aria-label="ARISE" fill-rule="evenodd">
+      <path id="letter-A" d="M333 1018 L414 896.5 L456 896.5 L479.5 1018 L440.5 1018 L437 994.5 L387 994.5 L372.5 1018 Z M400.5 969 L433.5 969 L427 925 Z"/>
+      <path id="letter-R" d="M487 1018 L518 896.5 L576 896.5 C605 896.5 619.5 907.5 619.5 929 C619.5 952 604.5 970 578 976.5 L604.5 1018 L559 1018 L540.5 982 L531.5 982 L523 1018 Z M538 954.5 L558 954.5 C572.5 954.5 580.5 946 580.5 934.5 C580.5 927 575 923 566 923 L546 923 Z"/>
+      <path id="letter-I" d="M612 1018 L644 896.5 L681.5 896.5 L649.5 1018 Z"/>
+      <path id="letter-S" d="M665.5 1004.5 L682 979.5 C695 987 708.5 992 722.5 992 C732.5 992 738.5 989 738.5 983.5 C738.5 977.5 729.5 974.5 714.5 968 C696.5 960.5 686.5 953 686.5 938.5 C686.5 914.5 711 895.5 745 895.5 C766 895.5 784.5 900.5 798.5 910 L780.5 936 C768 928.5 755 924 742 924 C733 924 726.5 927 726.5 932.5 C726.5 939 736 942 751 948 C771 956.5 781 964.5 781 979.5 C781 1003.5 757.5 1020.5 722 1020.5 C700 1020.5 679 1015 665.5 1004.5 Z"/>
+      <path id="letter-E" d="M786 1018 L819 896.5 L921.5 896.5 L914 924 L847.5 924 L842.5 943.5 L903 943.5 L895.5 970 L835 970 L829.5 990 L898.5 990 L890.5 1018 Z"/>
+    </g>
+    <g id="badge-outline" inkscape:label="Hexagon • outline">
+      <path fill="none" stroke="#00113F" stroke-width="29" d="M617 49 C623 45 631 45 637 49 L1142 357 C1149 361 1152 367 1152 375 L1152 907 C1152 915 1149 921 1142 925 L637 1233 C631 1237 623 1237 617 1233 L112 925 C105 921 102 915 102 907 L102 375 C102 367 105 361 112 357 Z"/>
+    </g>
+  </g>
+</svg>

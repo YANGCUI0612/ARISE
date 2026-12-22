@@ -1,0 +1,74 @@
+# Config of the screen of the paper: 12,641 genes, 23 androgen comparisons.
+#
+#   arise run --config config/paper.yaml
+#
+# Paths are relative to this file; the input tables are expected in data/ at the top of the
+# repository. docs/reproduce_paper.md lists the public datasets and how each table is built.
+# The parameters are written out in full; they are the defaults of the package.
+
+inputs:
+  elements: ../data/elements.tsv.gz
+  ar_peaks: ../data/ar_peaks.tsv.gz
+  chrom_sizes: ../data/hg38.chrom.sizes
+  genome: ../data/hg38.2bit
+  genes: ../data/genes.tsv
+  positives: ../data/hallmark_androgen_response.txt
+  contrasts: ../data/contrasts.tsv.gz
+  tumor_expression: ../data/data_mrna_seq_fpkm_polya.txt
+  tumor_samples: ../data/data_clinical_sample.txt
+
+output_dir: ../results
+
+# Stored AlphaGenome results (chunk_*.tsv.gz). With this entry stage 1 sends no request and
+# needs neither the API key nor the genome file.
+# alphagenome_dir: ../data/alphagenome
+
+sites:
+  atac_quantile: 0.75
+  ar_quantile: 0.90
+  window: 1048576
+  condition: "EFO:0005726"
+  min_length: 20
+  chunk_size: 500
+  workers: 4
+  timeout: 120
+  attempts: 6
+
+reach:
+  max_distance: 1000000
+  distance_floor: 5000
+  effect_clip: 3.0
+  hidden_size: 8
+  site_vector_size: 4
+  epochs: 60
+  learning_rate: 0.01
+  weight_decay: 0.01
+  n_folds: 5
+  models_per_fold: 100
+  negative_ratio: 10
+  split_seeds: 5
+  threads: 4
+
+response:
+  groups:
+    lncap: [LNCaP, C4-2]
+    vcap: [VCaP]
+  hidden_layers: [8, 8]
+  alpha: 0.01
+  max_iter: 500
+  n_folds: 5
+  models_per_fold: 20
+  negative_ratio: 10
+  split_seeds: 5
+
+relevance:
+  regulator: AR
+  pathology: Adenocarcinoma
+  max_nepc_score: 0.4
+  site_levels: [Bone, LN, Liver, Prostate]
+
+integration:
+  n_strata: 10
+  n_permutations: 1000
+  seed: 0
+  fdr_threshold: 0.05

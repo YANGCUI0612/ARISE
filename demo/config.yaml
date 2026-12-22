@@ -1,0 +1,24 @@
+# Demo run on the toy dataset in demo/data (simulated values, 600 genes).
+#
+#   arise run --config demo/config.yaml
+#
+# Paths are relative to this file. Parameters that are not listed take their defaults.
+
+inputs:
+  elements: data/elements.tsv.gz
+  ar_peaks: data/ar_peaks.tsv.gz
+  chrom_sizes: data/chrom_sizes.tsv
+  genes: data/genes.tsv
+  positives: data/positives.txt
+  contrasts: data/contrasts.tsv.gz
+  tumor_expression: data/tumor_expression_fpkm.txt
+  tumor_samples: data/tumor_samples.txt
+
+output_dir: results
+
+# Simulated AlphaGenome results for every site of the toy dataset.
+alphagenome_dir: data/alphagenome
+
+# 500 set networks instead of the default 2,500 keep the demo short.
+reach:
+  models_per_fold: 20

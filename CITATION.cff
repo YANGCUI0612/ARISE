@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use ARISE, please cite the paper below."
+title: "ARISE: Androgen Receptor Integrative Screening of Effectors"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YANGCUI0612/ARISE"
+authors:
+  - family-names: Cui
+    given-names: Yang
+abstract: >-
+  ARISE is a three-layer screen for androgen receptor target genes. It combines
+  AR-bound regulatory sites and AlphaGenome 2 in silico perturbation (Reach),
+  the transcriptional response of prostate cancer cell lines to androgen
+  (Response) and the association with AR mRNA in tumors (Relevance) into one
+  ranked gene list with a permutation false discovery rate.
+keywords:
+  - androgen receptor
+  - prostate cancer
+  - gene regulation
+  - AlphaGenome
+  - neural network
+# Placeholder for the paper: fill in title, authors, journal, year, volume, pages and DOI on publication.
+preferred-citation:
+  type: article
+  title: "PAPER TITLE (placeholder)"
+  authors:
+    - family-names: Cui
+      given-names: Yang
+  journal: "JOURNAL (placeholder)"

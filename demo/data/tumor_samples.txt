@@ -1,0 +1,135 @@
+#Sample Identifier	Patient Identifier	Tissue Site	Pathology Classification	NEPC Score (PolyA)
+#A unique sample identifier.	Identifier to uniquely specify a patient.	Tissue Site	Pathology Classification	NEPC Score (PolyA)
+#STRING	STRING	STRING	STRING	NUMBER
+#1	1	1	1	1
+SAMPLE_ID	PATIENT_ID	TISSUE_SITE	PATHOLOGY_CLASSIFICATION	NEPC_POLYA_SCORE
+TOY_0119_T	TOY_0119	Bone	Adenocarcinoma	0.0917
+TOY_0019_T	TOY_0019	Liver	Adenocarcinoma with NE features	0.0363
+TOY_0086_T	TOY_0086	Liver	Adenocarcinoma	0.0883
+TOY_0082_T	TOY_0082	Bone	Adenocarcinoma with NE features	0.0903
+TOY_0105_T2	TOY_0105	Bone	Adenocarcinoma	0.2255
+TOY_0068_T	TOY_0068	LN	Adenocarcinoma	0.0593
+TOY_0053_T	TOY_0053	Bone	Adenocarcinoma	0.0561
+TOY_0011_T	TOY_0011	Liver	Adenocarcinoma	0.0853
+TOY_0046_T	TOY_0046	Bone	Adenocarcinoma	0.2321
+TOY_0116_T	TOY_0116	Liver	Adenocarcinoma	0.0771
+TOY_0042_T	TOY_0042	LN	Adenocarcinoma	0.0156
+TOY_0047_T	TOY_0047	Bone	Adenocarcinoma	0.227
+TOY_0076_T	TOY_0076	Other Soft tissue	Adenocarcinoma	0.0169
+TOY_0079_T	TOY_0079	LN	Adenocarcinoma	0.0054
+TOY_0014_T2	TOY_0014	Bone	Adenocarcinoma	0.0004
+TOY_0087_T	TOY_0087	LN	Adenocarcinoma	0.4312
+TOY_0017_T	TOY_0017	LN	Small cell	0.185
+TOY_0115_T	TOY_0115	Bone	Adenocarcinoma	0.0569
+TOY_0072_T	TOY_0072	Bone	Small cell	0.1525
+TOY_0092_T	TOY_0092	LN	Adenocarcinoma	0.1862
+TOY_0058_T	TOY_0058	LN	Adenocarcinoma	0.0313
+TOY_0101_T	TOY_0101	Bone	Adenocarcinoma	0.0875
+TOY_0007_T	TOY_0007	Bone	Adenocarcinoma	0.0834
+TOY_0005_T	TOY_0005	Bone	Adenocarcinoma	0.0659
+TOY_0081_T	TOY_0081	LN	Adenocarcinoma	0.3071
+TOY_0099_T2	TOY_0099	LN	Adenocarcinoma	0.0393
+TOY_0064_T	TOY_0064	Other Soft tissue	Adenocarcinoma	0.1191
+TOY_0009_T	TOY_0009	Bone	Adenocarcinoma	0.0294
+TOY_0051_T	TOY_0051	LN	Adenocarcinoma	0.0532
+TOY_0093_T	TOY_0093	LN	Adenocarcinoma	0.493
+TOY_0043_T	TOY_0043	Lung	Adenocarcinoma	0.1806
+TOY_0083_T	TOY_0083	Bone	Adenocarcinoma	
+TOY_0075_T	TOY_0075	Bone	Adenocarcinoma	0.031
+TOY_0014_T	TOY_0014	Liver	Adenocarcinoma	0.1365
+TOY_0035_T	TOY_0035	Bone	Adenocarcinoma	0.0624
+TOY_0103_T	TOY_0103	LN	Adenocarcinoma	0.3425
+TOY_0073_T	TOY_0073	Liver	Adenocarcinoma	0.2984
+TOY_0045_T	TOY_0045	Bone	Adenocarcinoma with NE features	0.3707
+TOY_0112_T	TOY_0112	LN	Small cell	0.1601
+TOY_0022_T	TOY_0022	LN	Small cell	0.031
+TOY_0085_T	TOY_0085	Bone	Adenocarcinoma	0.1958
+TOY_0024_T	TOY_0024	LN	Adenocarcinoma	0.0879
+TOY_0040_T	TOY_0040	LN	Adenocarcinoma	
+TOY_0054_T	TOY_0054	LN	Adenocarcinoma	0.0414
+TOY_0088_T	TOY_0088	Other Soft tissue	Adenocarcinoma	0.1045
+TOY_0006_T	TOY_0006	Bone	Adenocarcinoma	0.2576
+TOY_0106_T	TOY_0106	LN	Adenocarcinoma	0.1278
+TOY_0060_T	TOY_0060	Bone	Small cell	0.563
+TOY_0020_T	TOY_0020	Other Soft tissue	Adenocarcinoma	
+TOY_0091_T	TOY_0091	Bone	Adenocarcinoma	0.1661
+TOY_0108_T	TOY_0108	LN	Adenocarcinoma	
+TOY_0063_T	TOY_0063	Bone	Adenocarcinoma	0.0356
+TOY_0031_T	TOY_0031	Bone	Adenocarcinoma	0.4907
+TOY_0096_T2	TOY_0096	Bone	Adenocarcinoma	0.2293
+TOY_0104_T	TOY_0104	LN	Adenocarcinoma	0.1514
+TOY_0044_T	TOY_0044	Bone	Adenocarcinoma	0.2722
+TOY_0095_T	TOY_0095	Bone	Adenocarcinoma	0.0602
+TOY_0001_T	TOY_0001	LN	Adenocarcinoma	0.4922
+TOY_0016_T	TOY_0016	LN	Adenocarcinoma	0.1175
+TOY_0118_T	TOY_0118	Other Soft tissue	Adenocarcinoma	0.0354
+TOY_0109_T	TOY_0109	Liver	Adenocarcinoma	0.1121
+TOY_0066_T	TOY_0066	LN	Adenocarcinoma	0.2619
+TOY_0105_T	TOY_0105	Bone	Small cell	
+TOY_0089_T	TOY_0089	Bone	Adenocarcinoma	0.3178
+TOY_0062_T	TOY_0062	LN	Adenocarcinoma	0.1125
+TOY_0098_T	TOY_0098	Liver	Adenocarcinoma	0.222
+TOY_0067_T	TOY_0067	LN	Adenocarcinoma	0.1483
+TOY_0037_T2	TOY_0037	LN	Small cell	0.0329
+TOY_0120_T	TOY_0120	LN	Adenocarcinoma with NE features	0.0518
+TOY_0111_T	TOY_0111	LN	Adenocarcinoma	0.0513
+TOY_0015_T	TOY_0015	Other Soft tissue	Adenocarcinoma	0.0584
+TOY_0013_T	TOY_0013	LN	Adenocarcinoma	0.1921
+TOY_0099_T	TOY_0099	Bone	Adenocarcinoma	0.0946
+TOY_0012_T	TOY_0012	LN	Adenocarcinoma	0.1553
+TOY_0023_T	TOY_0023	Liver	Adenocarcinoma	0.0285
+TOY_0059_T	TOY_0059	Liver	Adenocarcinoma	0.0065
+TOY_0033_T	TOY_0033	Prostate	Adenocarcinoma	0.2386
+TOY_0107_T	TOY_0107	Other Soft tissue	Adenocarcinoma	0.0136
+TOY_0102_T	TOY_0102	LN	Adenocarcinoma	0.3434
+TOY_0090_T	TOY_0090	LN	Adenocarcinoma	0.312
+TOY_0056_T	TOY_0056	LN	Adenocarcinoma	0.0103
+TOY_0032_T	TOY_0032	LN	Adenocarcinoma	0.0006
+TOY_0036_T	TOY_0036	LN	Adenocarcinoma	0.0437
+TOY_0084_T	TOY_0084	Liver	Adenocarcinoma	0.0175
+TOY_0050_T	TOY_0050	Other Soft tissue	Small cell	0.0111
+TOY_0025_T	TOY_0025	Other Soft tissue	Adenocarcinoma	0.3542
+TOY_0010_T	TOY_0010	Other Soft tissue	Adenocarcinoma	0.0001
+TOY_0038_T	TOY_0038	Lung	Adenocarcinoma	0.3938
+TOY_0037_T	TOY_0037	Prostate	Adenocarcinoma	0.0985
+TOY_0004_T	TOY_0004	LN	Adenocarcinoma	0.0274
+TOY_0100_T	TOY_0100	LN	Adenocarcinoma	0.0372
+TOY_0065_T	TOY_0065	LN	Adenocarcinoma	0.1848
+TOY_0041_T	TOY_0041	Bone	Adenocarcinoma	0.0998
+TOY_0038_T2	TOY_0038	Bone	Adenocarcinoma	0.0767
+TOY_0071_T	TOY_0071	Liver	Adenocarcinoma	0.0247
+TOY_0094_T	TOY_0094	Prostate	Adenocarcinoma	0.0968
+TOY_0096_T	TOY_0096	Bone	Adenocarcinoma	0.0954
+TOY_0110_T	TOY_0110	Bone	Adenocarcinoma	0.1272
+TOY_0054_T2	TOY_0054	Bone	Adenocarcinoma	0.0228
+TOY_0080_T	TOY_0080	LN	Adenocarcinoma	0.0611
+TOY_0048_T	TOY_0048	LN	Adenocarcinoma	0.1419
+TOY_0074_T	TOY_0074	LN	Adenocarcinoma	0.0278
+TOY_0018_T	TOY_0018	Bone	Adenocarcinoma	0.1456
+TOY_0061_T	TOY_0061	Bone	Adenocarcinoma	
+TOY_0069_T	TOY_0069	Prostate	Adenocarcinoma	0.0878
+TOY_0026_T	TOY_0026	Liver	Adenocarcinoma	0.0373
+TOY_0039_T	TOY_0039	Bone	Adenocarcinoma	0.2542
+TOY_0049_T	TOY_0049	LN	Adenocarcinoma	0.0638
+TOY_0034_T	TOY_0034	Lung	Adenocarcinoma	0.1989
+TOY_0021_T	TOY_0021	LN	Adenocarcinoma	0.265
+TOY_0113_T	TOY_0113	LN	Adenocarcinoma	0.1448
+TOY_0114_T	TOY_0114	Bone	Adenocarcinoma with NE features	0.0262
+TOY_0008_T	TOY_0008	Bone	Adenocarcinoma	0.062
+TOY_0097_T	TOY_0097	LN	Adenocarcinoma	0.3047
+TOY_0028_T	TOY_0028	Liver	Adenocarcinoma with NE features	0.0197
+TOY_0031_T2	TOY_0031	LN	Adenocarcinoma	0.045
+TOY_0055_T	TOY_0055	LN	Adenocarcinoma	0.3487
+TOY_0003_T	TOY_0003	Prostate	Adenocarcinoma	0.1783
+TOY_0005_T2	TOY_0005	Bone	Adenocarcinoma	0.0719
+TOY_0077_T	TOY_0077	Liver	Adenocarcinoma	0.1626
+TOY_0070_T	TOY_0070	Bone	Adenocarcinoma	0.1234
+TOY_0052_T	TOY_0052	Liver	Adenocarcinoma	0.2143
+TOY_0029_T	TOY_0029	Other Soft tissue	Adenocarcinoma	0.1882
+TOY_0117_T	TOY_0117	LN	Adenocarcinoma	0.1765
+TOY_0030_T	TOY_0030	Other Soft tissue	Adenocarcinoma	0.3558
+TOY_0070_T2	TOY_0070	LN	Adenocarcinoma	0.2437
+TOY_0078_T	TOY_0078	Bone	Adenocarcinoma	0.1429
+TOY_0057_T	TOY_0057	LN	Adenocarcinoma	0.1626
+TOY_0027_T	TOY_0027	LN	Adenocarcinoma	0.0404
+TOY_0002_T	TOY_0002	LN	Adenocarcinoma	0.2231

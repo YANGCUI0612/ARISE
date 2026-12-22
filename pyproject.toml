@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=75.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arise"
+dynamic = ["version"]
+description = "ARISE (Androgen Receptor Integrative Screening of Effectors): a three-layer screen for androgen receptor target genes"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+authors = [{ name = "Yang Cui" }]
+keywords = ["androgen receptor", "prostate cancer", "gene regulation", "AlphaGenome", "neural network"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: MacOS",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+# Exact versions: the scores of the networks depend on the versions of PyTorch and scikit-learn.
+dependencies = [
+    "numpy==2.5.2",
+    "pandas==3.0.5",
+    "scikit-learn==1.9.0",
+    "torch==2.9.1",
+    "PyYAML==6.0.1",
+]
+
+[project.optional-dependencies]
+# Stage 1 calls to the AlphaGenome API.
+alphagenome = ["alphagenome==2.0.0", "twobitreader==4.0.2"]
+test = ["pytest>=7.4.4"]
+
+[project.scripts]
+arise = "arise.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = { attr = "arise.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 120
+
+[tool.isort]
+profile = "black"
+line_length = 120

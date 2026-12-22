@@ -1,0 +1,16 @@
+# Planted AR targets that are not in the positive gene set (not an input of the pipeline)
+GENE005
+GENE020
+GENE022
+GENE041
+GENE120
+GENE133
+GENE146
+GENE197
+GENE219
+GENE274
+GENE327
+GENE342
+GENE416
+GENE489
+GENE516

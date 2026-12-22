@@ -1,0 +1,19 @@
+# Conda environment with the package versions ARISE was tested with.
+#
+#   conda env create -f environment.yml
+#   conda activate arise
+name: arise
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.7
+  - pip
+  - pip:
+      - numpy==2.5.2
+      - pandas==3.0.5
+      - scikit-learn==1.9.0
+      - torch==2.9.1
+      - PyYAML==6.0.1
+      - pytest==9.2.0
+      - -e .
+# Stage 1 (AlphaGenome requests) also needs:  pip install -e ".[alphagenome]"
